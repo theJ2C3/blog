@@ -640,7 +640,7 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
   # Site verification code for Google/Bing/Yandex/Pinterest/Baidu
   # 网站验证代码，用于 Google/Bing/Yandex/Pinterest/Baidu
   [params.verification]
-    google = ""
+    google = "Tr3R87I4lC6LrZcbLiGiCWM0tRdtetdJecnYgpN7_sw"
     bing = ""
     yandex = ""
     pinterest = ""
